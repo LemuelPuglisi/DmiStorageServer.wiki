@@ -7,13 +7,13 @@ Here you will easily find all the microservices that our server offers.
 #### APIs Documentation Tree
 
 - **Authentication related requests**
-  - [**User**]()
-  - [**Passport & Authenticated requests**]() 
+  - [**User**](https://github.com/LemuelPuglisi/DmiStorageServer/wiki/User-APIs)
+  - [**Passport & Authenticated requests**](https://github.com/LemuelPuglisi/DmiStorageServer/wiki/Passport-&-Authenticated-requests) 
 
 - **Storage related requests**
 
-  - [**Courses**]()
-  - [**Folders**]()
-  - [**Files**]()
+  - [**Courses**](https://github.com/LemuelPuglisi/DmiStorageServer/wiki/Courses-APIs)
+  - [**Folders**](https://github.com/LemuelPuglisi/DmiStorageServer/wiki/Folders-APIs)
+  - [**Files**](https://github.com/LemuelPuglisi/DmiStorageServer/wiki/Files-APIs)
 
   
