@@ -2,12 +2,13 @@
 
 Here you will easily find all the microservices that our server offers.
 
+> *Please note that all store/update/delete requests need authentication, anyway you can find documentation about Authenticated requests in the 'Passport & Authenticated requests page'*
+
 #### APIs Documentation Tree
 
-- [**Authenticated requests**]()
 - **Authentication related requests**
   - [**User**]()
-  - [**Passport**]() 
+  - [**Passport & Authenticated requests**]() 
 
 - **Storage related requests**
 
