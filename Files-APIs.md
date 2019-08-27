@@ -15,7 +15,7 @@
     "message": "File successfully uploaded"
 }
 ```
-
+*****
  
 
 > **Name:** files.index
@@ -44,6 +44,7 @@
     }
 ]
 ```
+*****
 
 > **Name:** files.show
 >
@@ -69,7 +70,7 @@
     "updated_at": "2019-08-22 21:37:22"
 }
 ```
-
+*****
 
 
 > **Name:** files.update
@@ -87,7 +88,7 @@
     "message": "File successfully updated"
 }
 ```
-
+*****
 
 
 > **Name:** files.destroy
@@ -105,7 +106,7 @@
     "message": "File successfully deleted"
 }
 ```
-
+*****
 
 
 > **Name:** files.extension
@@ -136,7 +137,7 @@
     }
 ]
 ```
-
+*****
  
 
 > **Name:** files.folder
@@ -164,7 +165,7 @@
     "error": null
 }
 ```
-
+*****
  
 
 > **Name:** files.download
@@ -177,7 +178,7 @@
 >
 > **Response:** Forces the user's browser to download the file.
 
-
+*****
 
 > **Name:** files.stream
 >
