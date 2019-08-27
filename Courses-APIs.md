@@ -23,7 +23,7 @@
     }
 ]
 ```
-
+*****
 
 
 > **Name:** courses.show
@@ -46,7 +46,7 @@
     "updated_at": "2019-08-20 18:42:26"
 }
 ```
-
+*****
 
 
 > **Name:** courses.store
@@ -77,7 +77,7 @@ With errors
 }
 
 ```
-
+*****
 
 
 > **Name:** courses.update
@@ -96,7 +96,7 @@ With errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** courses.destroy
@@ -114,7 +114,7 @@ With errors
     "message": "Course successfully deleted"
 }
 ```
-
+*****
 
 
 > **Name:** courses.sort
@@ -152,7 +152,7 @@ With errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** courses.folders
@@ -194,7 +194,7 @@ With errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** courses.folders.sort 
@@ -236,7 +236,7 @@ With errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** courses.trend 
@@ -282,3 +282,4 @@ With errors
     "error": null
 }
 ```
+*****
