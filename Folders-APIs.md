@@ -24,7 +24,7 @@
     }
 ]
 ```
-
+*****
 
 
 > **Name:** folders.show
@@ -49,7 +49,7 @@
     "updated_at": "2019-08-21 21:21:10"
 }
 ```
-
+*****
 
 
 > **Name:** folders.store
@@ -76,7 +76,7 @@ with errors
     }
 }
 ```
-
+*****
 
 
 > **Name:** folders.update
@@ -94,7 +94,7 @@ with errors
     "message": "Folder updated successfully"
 }
 ```
-
+*****
 
 
 > **Name:** folders.destroy
@@ -112,7 +112,7 @@ with errors
     "message": "Folder deleted successfully"
 }
 ```
-
+*****
 
 
 > **Name:** folders.course
@@ -138,7 +138,7 @@ with errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** folders.parent
@@ -166,7 +166,7 @@ with errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** folders.subfolders
@@ -196,7 +196,7 @@ with errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** folders.files
@@ -240,8 +240,7 @@ with errors
     "error": null
 }
 ```
-
-
+*****
 
 
 
@@ -276,7 +275,7 @@ with errors
     "error": null
 }
 ```
-
+*****
 
 
 > **Name:** folders.files.sort
@@ -322,3 +321,4 @@ with errors
     "error": null
 }
 ```
+*****
