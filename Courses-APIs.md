@@ -63,13 +63,13 @@
 Without errors
 {
     "message": "Course created successfully",
-    "errors": null
+    "error": null
 }
 
 With errors
 {
     "message": "Course not created successfully",
-    "errors": {
+    "error": {
         "cfu": [
             "The cfu field is required."
         ]
